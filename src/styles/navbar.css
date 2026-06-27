@@ -1,0 +1,40 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.navbar h1 {
+  color: #1e293b;
+  margin: 0;
+}
+
+.navbar p {
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.add-user-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-user-btn:hover {
+  background: #1d4ed8;
+}
+
+.filter-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.filter-btn:hover {
+  background: #1d4ed8;
+}

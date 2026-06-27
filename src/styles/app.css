@@ -1,0 +1,25 @@
+@media (max-width:768px){
+
+.navbar{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.container{
+width:95%;
+}
+
+table{
+font-size:14px;
+}
+
+input{
+width:100%;
+}
+
+.btn-group{
+flex-direction:column;
+}
+
+}
